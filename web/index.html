@@ -9,7 +9,40 @@
     <body>
         <header>
             <div class="wrapper">
-                <img class="logo" src="images/GuardiansOfTheGalaxy.png" alt="Guardianes de la Galaxia">
+                <div class="logo-block" aria-label="Guardianes de la Galaxia">
+                    <div class="animated-logo" aria-hidden="true">
+                        <svg class="logo-layer logo-layer--primary" viewBox="0 0 180 140" role="img" focusable="false">
+                            <defs>
+                                <linearGradient id="logo-core-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#8df3ff" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="#005f83" />
+                                </linearGradient>
+                                <linearGradient id="logo-ring-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#ffe29f" />
+                                    <stop offset="50%" stop-color="#ffc400" />
+                                    <stop offset="100%" stop-color="#ff9f1c" />
+                                </linearGradient>
+                            </defs>
+                            <path fill="url(#logo-ring-gradient)" d="M90 10c-37 0-67 27-67 62 0 30 22.5 56 52.6 61.1l14.4 2.9 14.4-2.9C134.5 128 157 102 157 72c0-35-30-62-67-62z"/>
+                            <path fill="url(#logo-core-gradient)" d="M90 26c-26.5 0-48 20-48 46 0 21.6 15.3 40.4 37.2 44l10.8 1.8 10.8-1.8C122.7 112.4 138 93.6 138 72c0-26-21.5-46-48-46z"/>
+                            <path fill="#0b1c2c" opacity="0.95" d="M90 40c-17.2 0-31 13.6-31 30.3 0 13 8 24.3 19.7 28.7l11.3 4.3 11.3-4.3C113 94.6 121 83.3 121 70.3 121 53.6 107.2 40 90 40z"/>
+                            <path fill="#ffffff" d="M116 49l-10.5 9.8L109 74l-12.8-5.8L83.4 74l3.5-15.2L76 49h15l6.8-13.7L104.4 49z" opacity="0.95"/>
+                        </svg>
+                        <svg class="logo-layer logo-layer--wave" viewBox="0 0 180 140" role="img" focusable="false">
+                            <defs>
+                                <linearGradient id="logo-wave-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#30cfd0" />
+                                    <stop offset="50%" stop-color="#330867" />
+                                    <stop offset="100%" stop-color="#ff5f6d" />
+                                </linearGradient>
+                            </defs>
+                            <path fill="#0b1c2c" d="M90 14c-35 0-63 25-63 56 0 25.8 19 48 45 54.2l18 3.8 18-3.8c26-6.2 45-28.4 45-54.2 0-31-28-56-63-56z" opacity="0.95"/>
+                            <path fill="url(#logo-wave-gradient)" d="M34 86c8-10.5 20.4-15.2 34-10.4 13 4.7 25 12.2 38.2 12.2 15.6 0 25.6-7.4 32.8-18.6 7.6 10.4 10.6 22.5 7 31.4-3.2 8-11.3 13.6-22.7 16.2-17.6 4-38.5 1.7-54.6-4.1C50.3 106.9 38.1 96.6 34 86z"/>
+                            <path fill="#ffffff" opacity="0.9" d="M52 67c4.2-6.6 10.3-11.8 19-12 10.2-0.3 18.5 6.8 28.4 10.2 10.2 3.6 21.8 3.7 32.6-4 0.8 2.2 1.3 4.5 1.6 6.8-8.7 8.6-20 13-32.6 12.2-10.8-0.7-20.6-5.8-30.7-9.8C65.5 67.9 59 68.2 52 67z"/>
+                        </svg>
+                    </div>
+                    <span class="sr-only">Logo animado de Guardianes de la Galaxia</span>
+                </div>
                 <nav class="menu">
                     <ul>
                         <li><a href="#" class="active">Home</a></li>
